@@ -1,0 +1,6 @@
+# never commit program files or logs
+*.dll
+*.orig
+*.exe
+*.log
+__pycache__/
